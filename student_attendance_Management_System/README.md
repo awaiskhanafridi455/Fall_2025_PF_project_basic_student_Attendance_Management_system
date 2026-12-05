@@ -35,7 +35,7 @@ The goal is to bring essential academic management operations together in one or
 
 
 
-![alt text](image-3.png)
+
 
 ![alt text](image-4.png)
 
@@ -43,7 +43,7 @@ The goal is to bring essential academic management operations together in one or
 
 ![alt text](image-6.png)
 
-![alt text](image-7.png)
+
 
 ### 🔐 Login Interface
 
@@ -52,15 +52,15 @@ The goal is to bring essential academic management operations together in one or
 
 ![alt text](image-2.png)
 
+![alt text](image-3.png)
+
 ### 👨‍🏫 Teacher Dashboard
 
 ![alt text](image-1.png)
 
 ### 🎓 Student Dashboard
 
-\<p align="center">
-&#x20; \<img src="screenshots/student-dashboard.png" width="95%" alt="Student Dashboard"/>
-\</p>
+![alt text](image-7.png)
 
 ### 📅 Attendance Management
 
