@@ -40,7 +40,8 @@ The goal is to bring essential academic management operations together in one or
 
 ### 🎓 Student Dashboard
 
-![alt text](image-7.png)
+<img width="983" height="524" alt="image" src="https://github.com/user-attachments/assets/0fe49048-a329-4807-8a21-9d06c88dc783" />
+
 
 ### 📅 Attendance Management
 
