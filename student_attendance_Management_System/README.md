@@ -2,17 +2,6 @@
 
 ### A Windows-Based Academic Management Application Built with C++, Win32 API & SQLite
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus](https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge\&logo=cplusplus)" />
-&#x20; \<img src="[https://img.shields.io/badge/GUI-Win32%20API-0078D6?style=for-the-badge&logo=windows](https://img.shields.io/badge/GUI-Win32%20API-0078D6?style=for-the-badge\&logo=windows)" />
-&#x20; \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge\&logo=sqlite)" />
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge\&logo=windows)" />
-\</p>
-
-\<p align="center">
-&#x20; \<strong>One System. Three Roles. Smarter Academic Management.\</strong>
-\</p>
-
 ---
 
 ## 📌 About The Project
