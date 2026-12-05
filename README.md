@@ -29,7 +29,8 @@ The goal is to bring essential academic management operations together in one or
 ![alt text](image.png)
 ### 📊 Admin Dashboard
 
-![alt text](image-2.png)
+<img width="984" height="585" alt="image" src="https://github.com/user-attachments/assets/ea56a1ab-30a7-451b-b51c-7ce70d42728b" />
+
 
 ![alt text](image-3.png)
 
