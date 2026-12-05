@@ -31,9 +31,9 @@ The goal is to bring essential academic management operations together in one or
 
 
 
-![alt text](image-1.png)
 
-![alt text](image-2.png)
+
+
 
 ![alt text](image-3.png)
 
@@ -50,15 +50,11 @@ The goal is to bring essential academic management operations together in one or
 ![alt text](image.png)
 ### 📊 Admin Dashboard
 
-\<p align="center">
-&#x20; \<img src="screenshots/admin-dashboard.png" width="95%" alt="Admin Dashboard"/>
-\</p>
+![alt text](image-2.png)
 
 ### 👨‍🏫 Teacher Dashboard
 
-\<p align="center">
-&#x20; \<img src="screenshots/teacher-dashboard.png" width="95%" alt="Teacher Dashboard"/>
-\</p>
+![alt text](image-1.png)
 
 ### 🎓 Student Dashboard
 
