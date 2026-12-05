@@ -30,15 +30,6 @@ The goal is to bring essential academic management operations together in one or
 ## 🖥️ Application Preview
 
 
-
-
-
-
-
-
-
-![alt text](image-4.png)
-
 ![alt text](image-5.png)
 
 
