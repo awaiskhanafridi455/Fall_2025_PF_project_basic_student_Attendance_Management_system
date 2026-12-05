@@ -46,7 +46,8 @@ The goal is to bring essential academic management operations together in one or
 
 ### 📅 Attendance Management
 
-![alt text](image-6.png)
+<img width="977" height="582" alt="image" src="https://github.com/user-attachments/assets/9f59feb4-0fe3-400b-96b2-460212bc0bc8" />
+
 
 
 ## ✨ Key Features
