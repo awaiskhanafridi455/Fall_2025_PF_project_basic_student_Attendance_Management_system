@@ -41,7 +41,6 @@ The goal is to bring essential academic management operations together in one or
 
 ![alt text](image-5.png)
 
-![alt text](image-6.png)
 
 
 
@@ -64,11 +63,8 @@ The goal is to bring essential academic management operations together in one or
 
 ### 📅 Attendance Management
 
-\<p align="center">
-&#x20; \<img src="screenshots/attendance.png" width="95%" alt="Attendance Management"/>
-\</p>
+![alt text](image-6.png)
 
----
 
 ## ✨ Key Features
 
