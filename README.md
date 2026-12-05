@@ -2,17 +2,6 @@
 
 ### A Windows-Based Academic Management Application Built with C++, Win32 API & SQLite
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus](https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge\&logo=cplusplus)" />
-&#x20; \<img src="[https://img.shields.io/badge/GUI-Win32%20API-0078D6?style=for-the-badge&logo=windows](https://img.shields.io/badge/GUI-Win32%20API-0078D6?style=for-the-badge\&logo=windows)" />
-&#x20; \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge\&logo=sqlite)" />
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge\&logo=windows)" />
-\</p>
-
-\<p align="center">
-&#x20; \<strong>One System. Three Roles. Smarter Academic Management.\</strong>
-\</p>
-
 ---
 
 ## 📌 About The Project
@@ -29,55 +18,33 @@ The goal is to bring essential academic management operations together in one or
 
 ## 🖥️ Application Preview
 
-![alt text](image.png)
 
-![alt text](image-1.png)
+![alt text](image-5.png)
+
+
+
+
+### 🔐 Login Interface
+
+![alt text](image.png)
+### 📊 Admin Dashboard
 
 ![alt text](image-2.png)
 
 ![alt text](image-3.png)
 
-![alt text](image-4.png)
-
-![alt text](image-5.png)
-
-![alt text](image-6.png)
-
-![alt text](image-7.png)
-
-### 🔐 Login Interface
-
-\<!-- Replace the screenshot path with your actual image path -->
-
-\<p align="center">
-&#x20; \<img src="screenshots/login.png" width="85%" alt="Application Login Screen"/>
-\</p>
-
-### 📊 Admin Dashboard
-
-\<p align="center">
-&#x20; \<img src="screenshots/admin-dashboard.png" width="95%" alt="Admin Dashboard"/>
-\</p>
-
 ### 👨‍🏫 Teacher Dashboard
 
-\<p align="center">
-&#x20; \<img src="screenshots/teacher-dashboard.png" width="95%" alt="Teacher Dashboard"/>
-\</p>
+![alt text](image-1.png)
 
 ### 🎓 Student Dashboard
 
-\<p align="center">
-&#x20; \<img src="screenshots/student-dashboard.png" width="95%" alt="Student Dashboard"/>
-\</p>
+![alt text](image-7.png)
 
 ### 📅 Attendance Management
 
-\<p align="center">
-&#x20; \<img src="screenshots/attendance.png" width="95%" alt="Attendance Management"/>
-\</p>
+![alt text](image-6.png)
 
----
 
 ## ✨ Key Features
 
@@ -250,11 +217,3 @@ This project demonstrates practical implementation of:
 Computer Science Student
 
 ---
-
-\<p align="center">
-&#x20; \<strong>Student Attendance Management System\</strong>
-&#x20; \<br/>
-&#x20; Built with C++ | Win32 API | SQLite
-&#x20; \<br/>\<br/>
-&#x20; ⭐ If you find this project interesting, consider giving the repository a star!
-\</p>
