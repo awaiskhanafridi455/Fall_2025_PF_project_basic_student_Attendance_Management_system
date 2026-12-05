@@ -228,11 +228,3 @@ This project demonstrates practical implementation of:
 Computer Science Student
 
 ---
-
-\<p align="center">
-&#x20; \<strong>Student Attendance Management System\</strong>
-&#x20; \<br/>
-&#x20; Built with C++ | Win32 API | SQLite
-&#x20; \<br/>\<br/>
-&#x20; ⭐ If you find this project interesting, consider giving the repository a star!
-\</p>
