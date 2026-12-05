@@ -29,7 +29,7 @@ The goal is to bring essential academic management operations together in one or
 
 ## 🖥️ Application Preview
 
-![alt text](image.png)
+
 
 ![alt text](image-1.png)
 
@@ -47,12 +47,7 @@ The goal is to bring essential academic management operations together in one or
 
 ### 🔐 Login Interface
 
-\<!-- Replace the screenshot path with your actual image path -->
-
-\<p align="center">
-&#x20; \<img src="screenshots/login.png" width="85%" alt="Application Login Screen"/>
-\</p>
-
+![alt text](image.png)
 ### 📊 Admin Dashboard
 
 \<p align="center">
