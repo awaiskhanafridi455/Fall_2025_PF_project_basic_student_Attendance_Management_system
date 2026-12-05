@@ -19,7 +19,8 @@ The goal is to bring essential academic management operations together in one or
 ## 🖥️ Application Preview
 
 
-![alt text](image-5.png)
+<img width="984" height="601" alt="image" src="https://github.com/user-attachments/assets/2a229dd7-d795-4f18-95d5-5ffde860bdd9" />
+
 
 
 
