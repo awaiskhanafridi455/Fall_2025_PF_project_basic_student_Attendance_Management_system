@@ -26,7 +26,8 @@ The goal is to bring essential academic management operations together in one or
 
 ### 🔐 Login Interface
 
-![alt text](image.png)
+<img width="408" height="409" alt="image" src="https://github.com/user-attachments/assets/9a9d68e5-01ed-4ebd-ab4a-aee75eb383b3" />
+
 ### 📊 Admin Dashboard
 
 <img width="984" height="585" alt="image" src="https://github.com/user-attachments/assets/ea56a1ab-30a7-451b-b51c-7ce70d42728b" />
