@@ -33,11 +33,10 @@ The goal is to bring essential academic management operations together in one or
 <img width="984" height="585" alt="image" src="https://github.com/user-attachments/assets/ea56a1ab-30a7-451b-b51c-7ce70d42728b" />
 
 
-![alt text](image-3.png)
-
 ### 👨‍🏫 Teacher Dashboard
 
-![alt text](image-1.png)
+<img width="985" height="584" alt="image" src="https://github.com/user-attachments/assets/03b546cf-a35c-41ba-9ab2-77c3210d5573" />
+
 
 ### 🎓 Student Dashboard
 
